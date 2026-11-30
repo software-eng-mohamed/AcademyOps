@@ -23,7 +23,7 @@ RUN pnpm --filter @academyops/otp-connector build \
   && find /prod/otp-connector/dist -type f \
     \( -name '*.js.map' -o -name '*.d.ts' -o -name '*.d.ts.map' \) -delete
 
-FROM ghcr.io/puppeteer/puppeteer:25.16.0@sha256:956a72e3d523c76606efaad23392fbe33950370189f749715222c7427f57392b AS runtime
+FROM ghcr.io/puppeteer/puppeteer:25.19.0@sha256:ee4d05f4d7817c2cbb1bc3e3cf2dd9ff7a40ffc899a99bdcf56ecef95503fe45 AS runtime
 
 USER root
 RUN apt-get update \
